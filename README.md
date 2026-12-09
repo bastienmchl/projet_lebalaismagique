@@ -168,13 +168,7 @@ Ce projet présente une **solution complète de gestion digitale** développée 
 
 ---
 
-## � Documentation Technique
 
-Pour plus de détails sur l'architecture et les spécifications techniques, consultez :
-- 📄 [SPECIFICATIONS.md](./SPECIFICATIONS.md) - Architecture, stack, sécurité
-- 🔐 [AUDIT_SECURITE.md](./AUDIT_SECURITE.md) - Mesures de sécurité implémentées
-
----
 
 ## 📧 À Propos
 
